@@ -4,7 +4,7 @@
 
 **Duration:** Approximately 5 minutes
 
-🎥 [Watch the Kesar & Co. AI Support Copilot Demonstration](PASTE_VIDEO_LINK_HERE)
+🎥 [Watch the Kesar & Co. AI Support Copilot Demonstration]=(https://www.loom.com/share/a8ba62dc112145038d2720e9df52f91d)
 
 The demonstration covers:
 
